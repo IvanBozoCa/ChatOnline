@@ -11,14 +11,24 @@ Este proyecto implementa un sistema de chat para granjeros, diseñado para facil
 
 ## Instalación
 Para instalar y ejecutar el sistema de chat en tu entorno local, sigue estos pasos:
+
 1. Clona el repositorio:
-   git clone [[URL del repositorio](https://github.com/IvanBozoCa/ChatOnline)]
-3. Navega al directorio del proyecto:
-   cd sistema-chat-granjeros
-4. Ejecuta el servidor:
-   python server.py
-5. En una nueva terminal, ejecuta el cliente:
-   python client.py
+   ```bash
+   git clone https://github.com/IvanBozoCa/ChatOnline.git
+   ```
+2. Entra al directorio del proyecto:
+   ```bash
+   cd ChatOnline
+   ```
+3. Ejecuta el servidor:
+   ```bash
+   python servidor.py
+   ```
+4. En una nueva terminal, ejecuta el cliente:
+   ```bash
+   python cliente.py
+   ```
+
 ## Uso
 Para utilizar el chat, simplemente ejecuta el cliente, elige un nickname y comienza a enviar mensajes o comandos.
 
